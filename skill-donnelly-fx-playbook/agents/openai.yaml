@@ -1,0 +1,14 @@
+interface:
+  display_name: Donnelly FX Playbook
+  short_description: Review FX setups and test trading hypotheses
+  default_prompt: Use $skill-donnelly-fx-playbook to challenge my FX setup.
+  brand_color: '#2251FF'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
